@@ -1,10 +1,10 @@
-import { createCanvasRenderer } from "sframe-film/canvas"
-import { mountFilm } from "sframe-film/clip"
-import { createTemplateLoader } from "sframe-film/template-loader"
-import { skinFromTemplate, skinSources } from "sframe-film/skin-template"
-import { bindCharacterPose, sampleCharacter } from "sframe-film/character-pose"
-import { createCharacter } from "sframe-film/character"
-import { drawSkeleton } from "sframe-film/draw-skeleton"
+import { createCanvasRenderer } from "sframe-film-sdk/canvas"
+import { mountFilm } from "sframe-film-sdk/clip"
+import { createTemplateLoader } from "sframe-film-sdk/template-loader"
+import { skinFromTemplate, skinSources } from "sframe-film-sdk/skin-template"
+import { bindCharacterPose, sampleCharacter } from "sframe-film-sdk/character-pose"
+import { createCharacter } from "sframe-film-sdk/character"
+import { drawSkeleton } from "sframe-film-sdk/draw-skeleton"
 
 // Both halves use one pose. Only the illustrated actor registers selectable geometry.
 export function rigStudy({ createLayers, skin, patches = [], placement, behavior, palette, habitat }) {

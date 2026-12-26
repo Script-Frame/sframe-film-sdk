@@ -14,7 +14,7 @@ for (const path of [...Object.values(manifest.exports), "./examples/rigs/stage.j
   if (names.length) entries.push(`export { ${names.join(", ")} } from "../${path.slice(2)}"`)
 }
 
-const filename = "sframe-film.min.js"
+const filename = "sframe-film-sdk.min.js"
 async function bundle() {
   const directory = await mkdtemp(join(import.meta.dir, ".browser-"))
   try {
@@ -30,8 +30,8 @@ if (!result.success) throw new AggregateError(result.logs, "Browser SDK build fa
 if (result.outputs.length !== 1) throw Error("Film SDK must be a single self-contained module")
 const bytes = new Uint8Array(await result.outputs[0].arrayBuffer())
 const integrity = "sha256-" + createHash("sha256").update(bytes).digest("base64")
-const url = `https://cdn.jsdelivr.net/gh/2noScript/sframe-film@v${manifest.version}/dist/${filename}`
-const map = { imports: { "sframe-film": url }, integrity: { [url]: integrity } }
+const url = `https://cdn.jsdelivr.net/gh/2noScript/sframe-film-sdk@v${manifest.version}/dist/${filename}`
+const map = { imports: { "sframe-film-sdk": url }, integrity: { [url]: integrity } }
 await Bun.write(join(import.meta.dir, "dist", filename), bytes)
 await Bun.write(join(import.meta.dir, "dist", "film-importmap.json"), JSON.stringify(map, null, 2) + "\n")
 console.log(url, integrity, owners.size, "exports")

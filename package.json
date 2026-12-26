@@ -1,6 +1,6 @@
 {
-  "name": "sframe-film",
-  "version": "0.2.0-dev.0",
+  "name": "sframe-film-sdk",
+  "version": "0.2.0-dev.1",
   "private": true,
   "type": "module",
   "exports": {
