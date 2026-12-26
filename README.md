@@ -2,6 +2,12 @@
 
 Direct animated scenes, camera moves and character performances in SFrame.
 
+## Bundle URL
+
+```text
+https://cdn.jsdelivr.net/gh/Script-Frame/sframe-film-sdk@v1.0.1/dist/sframe-film-sdk.min.js
+```
+
 ## Usage
 
 Merge the [Film import map](dist/film-importmap.json) into the document head before any modules.
