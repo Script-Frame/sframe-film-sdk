@@ -1,5 +1,5 @@
 import { z } from "zod"
-import { node, key } from "../schema"
+import { node, key } from "sframe-character-sdk/drawing-schema"
 const id = z.string().regex(/^[a-zA-Z][a-zA-Z0-9_-]{0,47}$/)
 const positive = z.number().positive(),
   unit = z.number().min(0).max(1)

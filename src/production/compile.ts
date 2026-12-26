@@ -1,8 +1,8 @@
 import { productionSchema } from "./schema"
 import type { Production, Entry, Action, Owner, StoryScene } from "./schema"
-import { createDialogueTrack } from "../character/behavior/lip-sync/dialogue-track"
+import { createDialogueTrack } from "sframe-character-sdk/dialogue-track"
 import { armSocket, mix, smooth } from "../direction/motion"
-import { project, transform } from "../core/math/math"
+import { project, transform } from "sframe-character-sdk/math"
 
 export function indexById<T extends { id: string }>(items: T[], path: string) {
   const map = new Map<string, T>()

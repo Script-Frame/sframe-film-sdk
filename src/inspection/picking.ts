@@ -1,5 +1,5 @@
 import type { GeometryHit, ObjectIndex } from "sframe-sdk/contract"
-import type { XY } from "../scene/types"
+import type { XY } from "sframe-character-sdk/drawing-types"
 
 // Separating axes for convex outlines, including edge-only intersections.
 function separated(a: readonly XY[], b: readonly XY[]) {

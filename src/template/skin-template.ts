@@ -1,6 +1,6 @@
-import { artworkId } from "../character/appearance/skin/artwork-binding"
-import type { CharacterInstance } from "../character/character-instance"
-import type { SkinInput } from "../character/appearance/appearance-schema"
+import { artworkId } from "sframe-character-sdk/artwork-binding"
+import type { CharacterInstance } from "sframe-character-sdk/character-instance"
+import type { SkinInput } from "sframe-character-sdk/appearance-schema"
 import type { Template } from "./template-parser"
 import type { Shape } from "./vector-art"
 // A skin library describes artwork only. The prefab owns all attachment transforms.

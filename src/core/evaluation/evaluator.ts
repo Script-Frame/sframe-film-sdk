@@ -1,10 +1,11 @@
-import { indexAtTick } from "./timeline-search"
+import { indexAtTick } from "sframe-character-sdk/timeline-search"
 import { DrawGroup } from "../../renderer/draw-order"
 import { intersect } from "../../renderer/compositing"
-import { identity, inverse, multiply, transform } from "../math/math"
-import { validValue } from "../../scene/schema"
-import type { DrawItem, FilmNode, FilmProgram, Matrix2D, Params, PoseSampler, RigJoint, RigLayer, SceneSnapshot, Shot, XY } from "../../scene/types"
-import { sampleTrack } from "./track-sampler"
+import { identity, inverse, multiply, transform } from "sframe-character-sdk/math"
+import { validValue } from "sframe-character-sdk/drawing-schema"
+import type { DrawItem, FilmProgram, Params, PoseSampler, RigJoint, RigLayer, SceneSnapshot, Shot } from "../../scene/types"
+import type { FilmNode, Matrix2D, XY } from "sframe-character-sdk/drawing-types"
+import { sampleTrack } from "sframe-character-sdk/track-sampler"
 
 export function shotAt(program: FilmProgram, timeTicks: number): Shot {
   if (!Number.isSafeInteger(timeTicks) || timeTicks < 0 || timeTicks >= program.limits.durationTicks)

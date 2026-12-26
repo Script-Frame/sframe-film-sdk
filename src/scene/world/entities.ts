@@ -1,4 +1,4 @@
-import { freeze } from "../../core/compiler/immutable"
+import { freeze } from "sframe-character-sdk/immutable"
 import { componentSchema, entitySchema } from "./schema"
 import type { Entity, Component } from "./schema"
 

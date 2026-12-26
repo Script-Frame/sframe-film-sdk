@@ -1,39 +1,6 @@
-import type { MountContext, ObjectDescriptor, ObjectIndex, Region, Size } from "sframe-sdk/contract"
-import type { Rect } from "../renderer/compositing"
-export type Id = string
-export type Tick = number
-export type XY = readonly [number, number]
+import type { MountContext, ObjectIndex, Region, Size } from "sframe-sdk/contract"
+import type { FilmAsset, FilmNode, FilmObject, FilmTrack, Id, Matrix2D, NumericField, Rect, Tick, XY } from "sframe-character-sdk/drawing-types"
 export type Params = Readonly<Record<string, unknown>>
-export type FilmAsset = { id: Id; kind: "image" | "font"; path: string }
-export type Transform2D = {
-  x?: number
-  y?: number
-  rotation?: number
-  scaleX?: number
-  scaleY?: number
-  pivot?: XY
-  opacity?: number
-  visible?: boolean
-  zIndex?: number
-  sortingOrder?: number
-  parallax?: number
-  mask?: Rect
-  blend?: "multiply" | "screen" | "normal"
-}
-export type FilmNode = Transform2D & { id: Id; parentId?: Id; objectId?: Id } & (
-    | { kind: "group"; rigJoint?: boolean; sortingGroup?: boolean; clipRect?: Rect }
-    | { kind: "model"; modelId: string }
-    | { kind: "triangle"; points: readonly [XY, XY, XY]; fill: string }
-    | { kind: "rect"; width: number; height: number; fill: string }
-    | { kind: "circle"; radius: number; fill: string }
-    | { kind: "text"; text: string; fontId: Id; fontSize: number; fill: string }
-    | { kind: "sprite"; assetId: Id }
-    | { kind: "camera"; zoom: number }
-  )
-export type NumericField = "x" | "y" | "scaleX" | "scaleY" | "rotation" | "opacity" | "zoom"
-export type Easing = "step" | "linear" | "easeInOut" | { bezier: readonly [number, number, number, number] }
-export type FilmKey = { tick: Tick; value: number; easing?: Easing }
-export type FilmTrack = { target: Id; property: NumericField; keys: readonly FilmKey[] }
 export type Shot = {
   transition?: { version: 1; kind: "wipe"; durationTicks: Tick }
   id: Id
@@ -59,7 +26,6 @@ export type FilmLimits = {
 }
 export type FilmIssue = { code: string; path: string; message: string; shotId?: Id; nodeId?: Id }
 export type FilmProgram = { readonly definition: FilmDefinition; readonly limits: FilmLimits }
-export type Matrix2D = readonly [number, number, number, number, number, number]
 export type DrawItem = {
   readonly view?: Matrix2D
   readonly shotId?: string
@@ -80,9 +46,6 @@ export type SceneSnapshot = {
   readonly view: Matrix2D
   readonly items: readonly DrawItem[]
 }
-export type EditBinding =
-  { property: string; scope: "placement"; param: string } | { property: string; scope: "source"; nodeId: Id }
-export type FilmObject = ObjectDescriptor & { bindings: readonly EditBinding[] }
 export type FilmRegion = Omit<Region<unknown>, "state">
 export interface FilmInstance {
   renderAt(timeTicks: Tick, params: Params, signal: AbortSignal): Promise<void>

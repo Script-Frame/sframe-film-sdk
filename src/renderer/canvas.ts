@@ -2,7 +2,8 @@ import { spritePointTest } from "../inspection/sprite-picking"
 import type { GeometryHit } from "sframe-sdk/contract"
 import { screenTransform, screenOutline, screenMask } from "./compositing"
 import { createIndex } from "../inspection/picking"
-import type { FilmRenderer, XY, SceneSnapshot } from "../scene/types"
+import type { FilmRenderer, SceneSnapshot } from "../scene/types"
+import type { XY } from "sframe-character-sdk/drawing-types"
 
 function box(width: number, height: number): XY[] {
   return [

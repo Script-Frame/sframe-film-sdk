@@ -1,10 +1,7 @@
-import type { FilmNode, FilmKey } from "../types"
-import { sampleTrack } from "../../core/evaluation/track-sampler"
+import { checkKeys } from "sframe-character-sdk/key-order"
+import type { FilmNode } from "sframe-character-sdk/drawing-types"
+import { sampleTrack } from "sframe-character-sdk/track-sampler"
 import type { Component } from "./schema"
-export function checkKeys(keys: readonly FilmKey[], duration: number) {
-  if (keys.some((k, i) => k.tick > duration || (i > 0 && keys[i - 1].tick >= k.tick)))
-    throw Error("Invalid key order or time")
-}
 function tint(a: string, b: string, t: number) {
   if (a.length !== 7) throw Error("Expected RGB morph colors")
   return (

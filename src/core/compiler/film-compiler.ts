@@ -1,5 +1,5 @@
 import type { FilmDefinition, FilmLimits, FilmProgram } from "../../scene/types"
-import { freeze } from "./immutable"
+import { freeze } from "sframe-character-sdk/immutable"
 import { parseFilm } from "../validation/validation"
 export function compileFilm(definition: FilmDefinition, limits: FilmLimits): FilmProgram {
   const { issues, definition: parsed } = parseFilm(definition, limits)

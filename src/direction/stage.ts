@@ -1,9 +1,9 @@
-import { createDialogueTrack } from "../character/behavior/lip-sync/dialogue-track"
-import { solveArmAngles } from "../character/rig/ik/two-bone-ik"
+import { createDialogueTrack } from "sframe-character-sdk/dialogue-track"
+import { solveArmAngles } from "sframe-character-sdk/two-bone-ik"
 import { gripPoint, indexById, progress, stateAt } from "../production/compile"
 import type { ScenePlan } from "../production/compile"
 import type { Owner } from "../production/schema"
-import type { XY } from "../scene/types"
+import type { XY } from "sframe-character-sdk/drawing-types"
 import { armSocket, gait, idle, mix, smooth } from "./motion"
 
 export function compileBlocking(plan: ScenePlan) {

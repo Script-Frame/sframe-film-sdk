@@ -1,4 +1,4 @@
-import type { CharacterPose } from "../character/behavior/animation/character-pose"
+import type { CharacterPose } from "sframe-character-sdk/character-pose"
 
 // Draw in scene coordinates. The caller owns the viewport and camera transform.
 export function drawSkeleton(ctx: CanvasRenderingContext2D, pose: CharacterPose) {

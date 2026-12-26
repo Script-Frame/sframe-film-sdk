@@ -1,7 +1,7 @@
-import type { DrawItem, Matrix2D, SceneSnapshot, XY } from "../scene/types"
-import { inverse, multiply, project } from "../core/math/math"
+import type { DrawItem, SceneSnapshot } from "../scene/types"
+import type { Matrix2D, XY, Rect } from "sframe-character-sdk/drawing-types"
+import { inverse, multiply, project } from "sframe-character-sdk/math"
 
-export type Rect = { x: number; y: number; width: number; height: number }
 export function intersect(a: Rect, b: Rect): Rect {
   const x = Math.max(a.x, b.x),
     y = Math.max(a.y, b.y)

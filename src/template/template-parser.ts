@@ -1,4 +1,4 @@
-import type { CharacterDefinition } from "../character/schema"
+import type { CharacterDefinition } from "sframe-character-sdk/character-schema"
 import type { Shape } from "./vector-art"
 import { relative, required, numeric } from "./attributes"
 import { palette, geometry } from "./vector-art"

@@ -1,6 +1,6 @@
-import { attempt, fail, unwrap } from "../lego/core/result"
-import { indexBy } from "../lego/core/registry"
-import { key } from "../lego/serialization/graph-codec"
+import { attempt, fail, unwrap } from "sframe-character-sdk/result"
+import { indexBy } from "sframe-character-sdk/registry"
+import { key } from "sframe-character-sdk/graph-codec"
 import type {
   LegoCore,
   Result,
@@ -11,7 +11,7 @@ import type {
   Graph,
   CompiledGraph,
   Source,
-} from "../lego/core/lego-contract"
+} from "sframe-character-sdk/lego-contract"
 
 function indexScene(graph: Graph) {
   const definitions = indexBy(graph.definitions, key)

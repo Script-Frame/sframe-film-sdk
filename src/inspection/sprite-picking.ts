@@ -1,7 +1,8 @@
 import { screenTransform } from "../renderer/compositing"
-import { inverse, project } from "../core/math/math"
+import { inverse, project } from "sframe-character-sdk/math"
 import type { GeometryHit } from "sframe-sdk/contract"
-import type { Matrix2D, SceneSnapshot, XY } from "../scene/types"
+import type { SceneSnapshot } from "../scene/types"
+import type { Matrix2D, XY } from "sframe-character-sdk/drawing-types"
 
 type Sprite = { image: ImageBitmap; local: Matrix2D }
 

@@ -1,4 +1,4 @@
-# SFrame Film SDK 0.2.0-dev.1
+# SFrame Film SDK 1.0.0
 
 Browser ESM for editable 2D films. Keep the SFrame Clip API 1 host script in the document head.
 Place the following import map before the animation module.
@@ -7,10 +7,10 @@ Place the following import map before the animation module.
 <script type="importmap">
 {
   "imports": {
-    "sframe-film-sdk": "https://cdn.jsdelivr.net/gh/2noScript/sframe-film-sdk@v0.2.0-dev.1/dist/sframe-film-sdk.min.js"
+    "sframe-film-sdk": "https://cdn.jsdelivr.net/gh/Script-Frame/sframe-film-sdk@v1.0.0/dist/sframe-film-sdk.min.js"
   },
   "integrity": {
-    "https://cdn.jsdelivr.net/gh/2noScript/sframe-film-sdk@v0.2.0-dev.1/dist/sframe-film-sdk.min.js": "sha256-roHnAvo4ydZDJ0e5Nnx1RBQdS0hShCHfyEX76eHQKxE="
+    "https://cdn.jsdelivr.net/gh/Script-Frame/sframe-film-sdk@v1.0.0/dist/sframe-film-sdk.min.js": "sha256-FF5MsokBgDGQBZUD/9bxWU6+KrnUNdoZmaaEXCHLXMY="
   }
 }
 </script>

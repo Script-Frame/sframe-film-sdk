@@ -1,4 +1,4 @@
-import type { CharacterDefinition } from "../character/schema"
+import type { CharacterDefinition } from "sframe-character-sdk/character-schema"
 import type { Template } from "./template-parser"
 type TemplateBindings = Pick<CharacterDefinition, "controls" | "capabilities" | "visemes"> & {
   variants: Omit<CharacterDefinition["variants"][number], "shapes" | "excludes">[]

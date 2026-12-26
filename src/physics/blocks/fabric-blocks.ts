@@ -1,8 +1,8 @@
 import { z } from "zod"
-import { point, positive } from "../../character/schema"
-import { compileRigFabric, fabricGrid } from "../../character/rig/physics/fabric"
-import { registerBlock } from "../../lego/core/register-block"
-import type { LegoCore } from "../../lego/core/lego-contract"
+import { point, positive } from "sframe-character-sdk/character-schema"
+import { compileRigFabric, fabricGrid } from "sframe-character-sdk/fabric"
+import { registerBlock } from "sframe-character-sdk/register-block"
+import type { LegoCore } from "sframe-character-sdk/lego-contract"
 const boundary = { type: "physics.boundary", version: 1 }
 const constraints = z.strictObject({
   pins: z.array(point),

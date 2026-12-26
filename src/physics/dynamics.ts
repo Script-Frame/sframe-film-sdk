@@ -1,5 +1,5 @@
 import { fixedSteps } from "../core/math/steps"
-import type { XY } from "../scene/types"
+import type { XY } from "sframe-character-sdk/drawing-types"
 
 type Particle = { point: XY; pin?: (tick: number) => XY }
 type Fabric = {

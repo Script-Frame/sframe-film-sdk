@@ -1,9 +1,9 @@
-import { registerBlock } from "../../lego/core/register-block"
-import type { LegoCore, Json } from "../../lego/core/lego-contract"
-import { inverse, multiply, transform } from "../../core/math/math"
-import type { Matrix2D } from "../types"
-import { artwork } from "../../appearance/blocks/artwork"
-import { fail } from "../../lego/core/result"
+import { registerBlock } from "sframe-character-sdk/register-block"
+import type { LegoCore, Json } from "sframe-character-sdk/lego-contract"
+import { inverse, multiply, transform } from "sframe-character-sdk/math"
+import type { Matrix2D } from "sframe-character-sdk/drawing-types"
+import { artwork } from "sframe-character-sdk/artwork"
+import { fail } from "sframe-character-sdk/result"
 const camera = { type: "scene.camera", version: 1 }
 const environment = { type: "scene.environment", version: 1 }
 const prop = { type: "scene.prop", version: 1 }

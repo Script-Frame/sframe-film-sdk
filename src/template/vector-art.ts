@@ -1,4 +1,4 @@
-import type { CharacterDefinition } from "../character/schema"
+import type { CharacterDefinition } from "sframe-character-sdk/character-schema"
 import { required, numeric } from "./attributes"
 export type Shape = {
   source: { file: string; key: string }

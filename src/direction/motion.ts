@@ -1,4 +1,4 @@
-import type { XY } from "../scene/types"
+import type { XY } from "sframe-character-sdk/drawing-types"
 
 export function smooth(t: number) {
   const u = Math.max(0, Math.min(1, t))

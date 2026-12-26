@@ -1,7 +1,7 @@
-import { sampleTrack } from "../../core/evaluation/track-sampler"
-import type { FilmNode } from "../types"
+import { sampleTrack } from "sframe-character-sdk/track-sampler"
+import type { FilmNode } from "sframe-character-sdk/drawing-types"
 import type { Entity } from "./schema"
-import { checkKeys } from "./morph"
+import { checkKeys } from "sframe-character-sdk/key-order"
 
 export function compileVisuals(
   e: Entity,

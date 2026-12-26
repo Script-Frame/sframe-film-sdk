@@ -2,8 +2,8 @@ import { createCanvasRenderer } from "sframe-film-sdk/canvas"
 import { mountFilm } from "sframe-film-sdk/clip"
 import { createTemplateLoader } from "sframe-film-sdk/template-loader"
 import { skinFromTemplate, skinSources } from "sframe-film-sdk/skin-template"
-import { bindCharacterPose, sampleCharacter } from "sframe-film-sdk/character-pose"
-import { createCharacter } from "sframe-film-sdk/character"
+import { bindCharacterPose, sampleCharacter } from "sframe-character-sdk/character-pose"
+import { createCharacter } from "sframe-character-sdk/character"
 import { drawSkeleton } from "sframe-film-sdk/draw-skeleton"
 
 // Both halves use one pose. Only the illustrated actor registers selectable geometry.

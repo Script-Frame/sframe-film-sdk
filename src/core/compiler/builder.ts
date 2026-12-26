@@ -1,5 +1,6 @@
 import { compileFilm } from "./film-compiler"
-import type { Easing, FilmAsset, FilmDefinition, FilmKey, FilmLimits, FilmNode, FilmObject, FilmTrack, NumericField, ParamBinding, Shot, XY } from "../../scene/types"
+import type { FilmDefinition, FilmLimits, ParamBinding, Shot } from "../../scene/types"
+import type { Easing, FilmAsset, FilmKey, FilmNode, FilmObject, FilmTrack, NumericField, XY } from "sframe-character-sdk/drawing-types"
 
 type Span = { startTicks: number; durationTicks: number }
 
