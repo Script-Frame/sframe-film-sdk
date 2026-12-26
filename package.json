@@ -1,41 +1,7 @@
 {
   "name": "sframe-film-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "exports": {
-    "./film-core": "./src/scene/blocks/film-core.ts",
-    "./film-preview": "./src/runtime/film-preview.ts",
-    "./film-compiler": "./src/core/compiler/film-compiler.ts",
-    "./evaluator": "./src/core/evaluation/evaluator.ts",
-    "./template-loader": "./src/template/template-loader.ts",
-    "./character-template": "./src/template/character-template.ts",
-    "./skin-template": "./src/template/skin-template.ts",
-    "./clip": "./src/runtime/clip.ts",
-    "./particles": "./src/effects/particles.ts",
-    "./types": "./src/scene/types.ts",
-    "./canvas": "./src/renderer/canvas.ts",
-    "./draw-skeleton": "./src/renderer/draw-skeleton.ts",
-    "./three": "./src/renderer/three.js",
-    "./pixi": "./src/renderer/pixi.js",
-    "./validation": "./src/core/validation/validation.ts",
-    "./builder": "./src/core/compiler/builder.ts",
-    "./entities": "./src/scene/world/entities.ts",
-    "./world": "./src/scene/world/world.ts",
-    "./compile": "./src/production/compile.ts",
-    "./stage": "./src/direction/stage.ts",
-    "./motion": "./src/direction/motion.ts",
-    "./dynamics": "./src/physics/dynamics.ts"
-  },
-  "dependencies": {
-    "zod": "4.6.7",
-    "sframe-character-sdk": "file:./dependencies/sframe-character-sdk"
-  },
-  "devDependencies": {
-    "typescript": "^5.9.3"
-  },
-  "scripts": {
-    "build": "bun build-browser.ts",
-    "typecheck": "tsc --noEmit"
-  }
+  "exports": "./dist/sframe-film-sdk.min.js"
 }
