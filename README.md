@@ -5,7 +5,7 @@ Direct animated scenes, camera moves and character performances in SFrame.
 ## Bundle URL
 
 ```text
-https://cdn.jsdelivr.net/gh/Script-Frame/sframe-film-sdk@v1.0.1/dist/sframe-film-sdk.min.js
+https://cdn.jsdelivr.net/gh/Script-Frame/sframe-film-sdk@v1.0.2/dist/sframe-film-sdk.min.js
 ```
 
 ## Usage
